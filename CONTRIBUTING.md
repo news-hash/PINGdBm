@@ -23,3 +23,7 @@ Danke, dass du helfen willst! Am wertvollsten sind:
 3. GitHub Actions prüft alles unter Windows, baut `PINGdBm.exe` + portable ZIP + `SHA256SUMS.txt` und legt das Release an (Versionen mit „beta“ als Vorabversion).
 
 Lokal bauen: `powershell -ExecutionPolicy Bypass -File build\Build-Exe.ps1` (Windows) oder `build/build-exe.sh` (Linux/macOS mit Mono). Ergebnis im Ordner `dist`.
+
+## Lizenz deiner Beiträge
+
+PINGdBm steht unter der **PolyForm Noncommercial License 1.0.0** (siehe `LICENSE`): kostenlos für alle nicht-kommerziellen Zwecke, Verkauf nur mit Erlaubnis. Mit einem Pull Request erklärst du dich einverstanden, dass dein Beitrag unter dieser Lizenz Teil von PINGdBm wird und dass Jan Kiaulehn ihn auch unter einer anderen Lizenz verwenden darf (z. B. für eine spätere Lizenzänderung oder eine kommerzielle Einzelerlaubnis). Dein Name bleibt in der Änderungsgeschichte erhalten.

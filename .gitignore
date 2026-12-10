@@ -1,0 +1,7 @@
+# personal data and generated files – never in the repository
+settings.ini
+measurements/
+cache/
+dist/
+*.dll
+tools/*_TEST_RESULT.txt

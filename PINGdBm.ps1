@@ -9,7 +9,7 @@
   - Speed test Pro: download, upload, ping, ping under load (bufferbloat), jitter, packet loss, DNS
   - daily profile, floor plan heatmap, PDF report, problem check with fixes, 16 languages
   Start: double-click "Start-PINGdBm.bat". Windows 10/11 with Windows PowerShell 5.1 (built in).
-  License: MIT (see LICENSE)
+  License: PolyForm Noncommercial 1.0.0 (see LICENSE)
 #>
 param([switch]$Check, [switch]$Demo, [switch]$SelfTest, [switch]$NoSplash, [switch]$ShowConsole, [switch]$Speak, [switch]$Big, [long]$LaunchTicks = 0)
 # start times: how long each part of the start takes (written to measurements\start-times.txt, so a slow start can be found)
@@ -17,7 +17,7 @@ $StartClock = [Diagnostics.Stopwatch]::StartNew(); $StartMarks = New-Object Syst
 function Mark-Start([string]$n) { $StartMarks.Add($n + '=' + [int]$StartClock.ElapsedMilliseconds) }
 
 $ErrorActionPreference = 'Stop'
-$AppVersion = '2.4.0-beta.49'
+$AppVersion = '2.4.0-beta.50'
 $AppTitle   = 'PINGdBm'
 
 # newer accessibility of Windows Forms (screen reader notifications); must be switched on before Windows Forms loads

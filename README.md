@@ -3,7 +3,8 @@
 <h1 align="center">PINGdBm</h1>
 
 <p align="center"><b>Wie gut ist dein Internet wirklich?</b><br>
-Geschwindigkeit messen, Ausfälle aufzeichnen, Probleme finden – kostenlos, ohne Konto – installiert oder direkt vom USB-Stick.</p>
+Geschwindigkeit messen, Ausfälle aufzeichnen und herausfinden, woran es hakt – kostenlos, ohne Konto, installiert oder direkt vom USB-Stick.<br>
+Mit und für blinde und sehbehinderte Menschen entwickelt.</p>
 
 <p align="center">
   <a href="../../releases/latest"><b>⬇ Herunterladen</b></a> ·
@@ -14,7 +15,7 @@ Geschwindigkeit messen, Ausfälle aufzeichnen, Probleme finden – kostenlos, oh
 </p>
 
 <p align="center">
-  <img alt="Lizenz MIT" src="https://img.shields.io/badge/Lizenz-MIT-f97316">
+  <img alt="Lizenz: nicht-kommerziell" src="https://img.shields.io/badge/Lizenz-nicht--kommerziell-f97316">
   <img alt="Windows 10/11" src="https://img.shields.io/badge/Windows-10%20%7C%2011-1f2937">
   <img alt="Setup oder portabel" src="https://img.shields.io/badge/Setup%20oder-portabel-1f2937">
   <img alt="7 Sprachen" src="https://img.shields.io/badge/Sprachen-7-1f2937">
@@ -29,9 +30,11 @@ Geschwindigkeit messen, Ausfälle aufzeichnen, Probleme finden – kostenlos, oh
 - **Eine Zahl, die man versteht.** Statt Fachchinesisch: „Deine Leitung ist gut“ – plus wofür sie reicht (Streaming, Videocalls, Gaming) und wie viel Prozent deines Tarifs ankommen.
 - **Für Laien gemacht, für Profis tief genug.** Ein Knopf für den Test. Wer mehr wissen will, bekommt Verlaufsgrafiken, Stresstest (Ping bei 25–100 % Last, Bufferbloat-Note), Jitter, Paketverlust, DNS-Zeit und eine Langzeitmessung bis 7 Tage mit PDF-Protokoll.
 - **Portabel.** Läuft vom USB-Stick. Es wird nichts installiert und nichts auf den Computer kopiert – alles bleibt im Programmordner.
-- **Barrierefrei.** Bedienbar ohne Maus und mit Bildschirmleser (NVDA, JAWS, Windows-Sprachausgabe), mit eigener Sprachausgabe und großer Ansicht.
-- **Ehrlich.** Nur echte Messwerte, nichts geschönt. Kein Konto, keine Werbung, keine Telemetrie. Offener Quelltext.
-- **Gratis.** MIT-Lizenz, keine kostenpflichtigen Bibliotheken oder Dienste.
+- **Sagt, woran es liegt.** Hakt es, drückst du Strg+Alt+R. PINGdBm vergleicht Router und Internet im selben Moment und sagt, ob das WLAN, die Leitung oder der Anbieter die Ursache war.
+- **Barrierefrei von Anfang an.** Mit und für blinde und sehbehinderte Menschen entwickelt: komplett ohne Maus bedienbar, mit Bildschirmleser (NVDA, JAWS, Windows-Sprachausgabe), eigener Sprachausgabe und großer Ansicht.
+- **Ehrlich.** Nur echte Messwerte, nichts geschönt. Jedes Ergebnis nennt die Testserver beim Namen. Kein Konto, keine Werbung, keine Telemetrie. Offener Quelltext.
+- **Alles schwarz auf weiß.** Jede Messung landet sofort als durchsuchbares PDF im Ordner „Ergebnisse“ – zum Nachlesen oder für den Anbieter. PINGdBm ergänzt die amtliche Messung (in Deutschland: Breitbandmessung der Bundesnetzagentur), ersetzt sie aber nicht.
+- **Gratis.** Kostenlos für alle privaten und gemeinnützigen Zwecke, keine kostenpflichtigen Bibliotheken oder Dienste.
 
 ## Was es kann
 
@@ -43,10 +46,12 @@ Geschwindigkeit messen, Ausfälle aufzeichnen, Probleme finden – kostenlos, oh
 | **Langzeitmessung** | 1 Stunde bis 7 Tage, alle 5 bis 60 Minuten ein Test – mit Auswertung nach Uhrzeit, Ausfällen und einem mehrseitigen PDF-Protokoll. |
 | **Empfang** | Für LTE/5G-Router: den besten Platz in der Wohnung finden, Signal live (Note, dB, dBm), Antenne ausrichten, Grundriss-Heatmap. Erscheint nur, wenn es sinnvoll ist. |
 | **Verlauf** | Alle Messungen, Ausfälle mit Dauer, Tagesprofil. Automatisch messen alle 15 Minuten bis einmal täglich. |
-| **Diagnose** | Prüft WLAN, Router, SIM, Ping, DNS und Webseiten unabhängig voneinander – mit verständlichem Lösungsvorschlag. Profi-Werkzeuge: Route (wie WinMTR), DNS-Vergleich, IPv4/IPv6. |
+| **Problem-Check** | Prüft WLAN, Router, SIM, Ping, DNS und Webseiten unabhängig voneinander – mit verständlichem Lösungsvorschlag. Profi-Werkzeuge: Route (wie WinMTR), DNS-Vergleich, IPv4/IPv6. |
 | **⚑ Gerade geruckelt** | Ein Druck (Mini-Ansicht, Werkzeuge oder **Strg+Alt+R** überall in Windows) hält den Moment fest. PINGdBm wertet 2 Minuten davor bis 1 Minute danach aus – Router-Ping, Internet-Ping, Funkwerte, Leitung, Windows-Meldungen – und sagt, ob es am Heimnetz, an Funk/Leitung oder am Anbieter lag. Auf Wunsch automatisch bei Aussetzern. |
 | **Extras → Gaming** | Eine Minute lang zehnmal pro Sekunde messen – Lag, Schwankung (Jitter), verlorene Pakete, mit Urteil für Online-Spiele. |
 | **Extras → PC** | Systeminfo, Festplatten-Check (SSD/HDD, Zustand), Speicher-Analyse mit Grafiken (Ordner, Dateitypen, Alter, Größen), Duplikaten und sicherem Aufräumen – nur eigene Dateien, nur in den Papierkorb, nur nach Bestätigung. Datenverkehr live mit Hinweis auf unbekannte Programme. |
+| **Ergebnisse** | Jede Messung sofort als durchsuchbares PDF und als Text. Pro Art bleibt das neueste Ergebnis – auf Wunsch auch alle älteren. |
+| **Router** | Funktioniert mit jedem Router. Zusätzliche Werte bei LTE/5G-Routern (Huawei, ZTE, Netgear, T-Mobile 5G) und – ohne Passwort über UPnP – bei FRITZ!Box, Speedport, Vodafone Station, Swisscom Internet-Box, Livebox und vielen mehr. Router-Liste für DE, AT, CH, USA, Japan und Frankreich. |
 | **Miniansicht** | Kleines Fenster mit 1–3 frei wählbaren Werten, fixierbar, durchsichtig, Größe ziehbar. |
 | **Hilfe-Modus** | »?« antippen und auf etwas zeigen: Erklärung in einfachen Worten, oft mit deinen eigenen Werten. |
 | **Hell / Dunkel** | Ein Klick, sofort. |
@@ -145,7 +150,7 @@ PINGdBm hilft, Probleme zu erkennen und zu dokumentieren. Rechtlich zählt das o
 
 ## Lizenz
 
-© 2026 Jan Kiaulehn · [MIT-Lizenz](LICENSE) – frei nutzen, verändern und weitergeben, ohne Gewähr.
+© 2026 Jan Kiaulehn · [PolyForm Noncommercial 1.0.0](LICENSE) – kostenlos nutzen, verändern und weitergeben für alle nicht-kommerziellen Zwecke (privat, Vereine, Schulen, Behörden). Verkauf oder kommerzielle Nutzung nur mit schriftlicher Erlaubnis. Ohne Gewähr.
 Huawei, ZTE, Netgear, AVM und FRITZ!Box sind Marken ihrer jeweiligen Inhaber; dieses Projekt steht mit ihnen in keiner Verbindung.
 
 ---
@@ -160,6 +165,6 @@ Huawei, ZTE, Netgear, AVM und FRITZ!Box sind Marken ihrer jeweiligen Inhaber; di
 - **Accessible:** every button and value is exposed to screen readers (NVDA, JAWS, Narrator). When a screen reader runs, PINGdBm's announcements go to it – in the user's own voice and speed, never a second voice on top. Without one, the Windows voice speaks (five rate steps). Large high-contrast view, full keyboard control (F1 lists all keys, F2 starts a test, F3 announces the result).
 - **Works with every router**; extra signal values with Huawei HiLink, ZTE and Netgear (beta), live line traffic with FRITZ!Box (beta).
 - **Extras:** diagnosis, gaming check, system info, disk check, storage analysis with charts and safe clean-up (own files only, to the recycle bin, after confirmation), live data traffic, mini window, help mode, light/dark.
-- **Honest and private:** real measurements only, no telemetry, no ads. © 2026 Jan Kiaulehn, MIT licence. 7 languages: German, English, French, Spanish, Italian, Chinese, Japanese (DE/EN by hand, others machine-translated – corrections welcome).
+- **Honest and private:** real measurements only, no telemetry, no ads. © 2026 Jan Kiaulehn, free for noncommercial use (PolyForm Noncommercial 1.0.0). 7 languages: German, English, French, Spanish, Italian, Chinese, Japanese (DE/EN by hand, others machine-translated – corrections welcome).
 
 **Download:** [Releases](../../releases/latest) – `PINGdBm.exe` (single file; unpacks to `PINGdBm-App` next to itself) or the portable ZIP (`Start-PINGdBm.bat`). Windows 10 (1809+) / 11. If SmartScreen warns: *More info → Run anyway* – see [SECURITY.md](SECURITY.md).

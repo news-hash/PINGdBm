@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.4.0-beta.50
+
+- **Neue Lizenz: PolyForm Noncommercial 1.0.0** statt MIT. PINGdBm bleibt kostenlos und der Quellcode offen – für private Nutzung, Lernen, Hobby, gemeinnützige Vereine, Schulen, Hochschulen und Behörden. Verkaufen oder damit Geld verdienen ist nur mit schriftlicher Erlaubnis des Urhebers erlaubt.
+
 ## 2.4.0-beta.49
 
 - **PDF-Bericht ging nicht mehr** („NULL kann nicht in DateTime konvertiert werden“): ein gespeicherter Stresstest ohne Uhrzeit brachte den Bericht zum Absturz – behoben.
