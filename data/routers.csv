@@ -1,0 +1,61 @@
+# PINGdBm - router list by country (shown in the router selection; entries of other countries are hidden)
+# Columns: id;countries;category;name;driver;ip
+#   countries: two-letter codes separated by commas, * = everywhere
+#   category: dsl, cable, fiber, mobile, mesh, other
+#   driver: upnp = line speed, link, uptime and traffic without password (if UPnP is on in the router), falls back to ping
+#           huawei / zte = signal values (password) · tmhome = signal values of T-Mobile/Nokia 5G gateways (no password)
+#           fritz = FRITZ!Box (UPnP on port 49000) · generic = ping, outages and speed test only
+#   ip: usual address; empty = the address Windows uses as gateway
+# Corrections and new routers are welcome via pull request (please add which firmware you tested).
+id;countries;category;name;driver;ip
+de-speedport;DE;dsl;Telekom Speedport Smart 3 / Smart 4 / Smart 4 Plus;upnp;192.168.2.1
+de-speedport-pro;DE;fiber;Telekom Speedport Pro / Pro Plus / Glasfaser;upnp;192.168.2.1
+de-vf-station;DE;cable;Vodafone Station (Arris, Technicolor, Sagemcom);upnp;192.168.0.1
+de-vf-easybox;DE;dsl;Vodafone EasyBox 804 / 805;upnp;192.168.2.1
+de-o2-homebox;DE;dsl;o2 HomeBox 2 / 3 / 6641;upnp;192.168.1.1
+de-o2-homespot;DE;mobile;o2 HomeSpot (Alcatel / TCL);generic;192.168.1.1
+de-1u1;DE;dsl;1&1 HomeServer (FRITZ!Box – unter FRITZ!Box wählen);fritz;192.168.178.1
+de-pyur;DE;cable;PŸUR / Tele Columbus Kabelrouter;upnp;
+de-dg;DE;fiber;Deutsche Glasfaser Router (Genexis, Adtran, FRITZ!Box);upnp;
+at-a1-box;AT;dsl;A1 WLAN Box (Zyxel, Huawei, Technicolor);upnp;10.0.0.138
+at-a1-fiber;AT;fiber;A1 Glasfaser-Modem;upnp;10.0.0.138
+at-a1-cube;AT;mobile;A1 Net Cube (Huawei);huawei;
+at-magenta-cable;AT;cable;Magenta Kabelmodem / Connect Box (Technicolor, Sagemcom, Compal);upnp;192.168.0.1
+at-magenta-home;AT;mobile;Magenta HomeNet Box (Huawei);huawei;192.168.8.1
+at-drei-hui;AT;mobile;Drei HUI / 5G Router (Huawei);huawei;192.168.8.1
+at-drei-zte;AT;mobile;Drei 5G Router (ZTE);zte;192.168.0.1
+ch-sc-ibox;CH;dsl;Swisscom Internet-Box 3 / 4 / 5 (plus, standard, light);upnp;192.168.1.1
+ch-sc-fiber;CH;fiber;Swisscom Internet-Box (Glasfaser);upnp;192.168.1.1
+ch-sunrise-cb;CH;cable;Sunrise Connect Box / Internet Box;upnp;192.168.0.1
+ch-salt-fiber;CH;fiber;Salt Fiber Box;upnp;192.168.1.1
+ch-5g-home;CH;mobile;Swisscom / Sunrise / Salt 5G Home (Huawei);huawei;192.168.8.1
+ch-5g-zte;CH;mobile;Sunrise / Salt 5G Home (ZTE);zte;192.168.0.1
+us-xfinity;US;cable;Xfinity Gateway XB6 / XB7 / XB8 (Comcast);upnp;10.0.0.1
+us-spectrum;US;cable;Spectrum WiFi Router (Sagemcom, Askey);upnp;192.168.1.1
+us-cox;US;cable;Cox Panoramic Gateway;upnp;192.168.0.1
+us-att;US;fiber;AT&T Gateway BGW210 / BGW320;upnp;192.168.1.254
+us-fios;US;fiber;Verizon Fios Router CR1000A / G3100;upnp;192.168.1.1
+us-tmhome;US;mobile;T-Mobile 5G Home Internet (Arcadyan KVD21, Sagemcom 5688W, G4AR, G4SE, Nokia 5G21);tmhome;192.168.12.1
+us-vz5g;US;mobile;Verizon 5G / LTE Home (Askey, Arcadyan, Nokia);generic;192.168.0.1
+us-starlink;*;other;Starlink Router (Satellit);generic;192.168.1.1
+jp-ntt;JP;fiber;NTT ひかり電話ルーター (PR-600, RX-600, XG-100NE …);upnp;192.168.1.1
+jp-aterm;JP;mesh;NEC Aterm (WX / WG);upnp;192.168.10.1
+jp-buffalo;JP;mesh;Buffalo AirStation (WSR / WXR);upnp;192.168.11.1
+jp-home5g;JP;mobile;docomo home 5G / au Speed Wi-Fi HOME / SoftBank Air;generic;
+jp-rakuten;JP;mobile;Rakuten Turbo / Rakuten WiFi Pocket;generic;
+fr-livebox;FR;fiber;Orange Livebox 5 / 6 / 7;upnp;192.168.1.1
+fr-livebox-dsl;FR;dsl;Orange Livebox (ADSL / VDSL);upnp;192.168.1.1
+fr-freebox;FR;fiber;Freebox (Pop, Delta, Ultra, Revolution);upnp;
+fr-sfr;FR;fiber;SFR Box 8 / 8X;upnp;192.168.1.1
+fr-bbox;FR;fiber;Bouygues Bbox (Must, Fit, Ultym);upnp;192.168.1.254
+fr-4g;FR;mobile;Orange / SFR / Bouygues 4G·5G Box (Huawei);huawei;192.168.8.1
+fr-4g-zte;FR;mobile;Orange Flybox / 5G Box (ZTE);zte;192.168.0.1
+all-asus;*;mesh;ASUS (RT, ZenWiFi, ROG);upnp;192.168.50.1
+all-netgear;*;mesh;Netgear Nighthawk / Orbi;upnp;192.168.1.1
+all-tplink;*;mesh;TP-Link Archer / Deco (WLAN);upnp;192.168.0.1
+all-linksys;*;mesh;Linksys (Velop, EA, MR);upnp;192.168.1.1
+all-eero;*;mesh;eero / Google Nest WiFi;upnp;
+all-unifi;*;other;Ubiquiti UniFi / EdgeRouter;upnp;
+all-openwrt;*;other;OpenWrt / GL.iNet (WLAN-Router);upnp;192.168.1.1
+all-mikrotik;*;other;MikroTik (RouterOS);upnp;192.168.88.1
+all-synology;*;mesh;Synology Router (RT, WRX);upnp;

@@ -1,0 +1,74 @@
+PASS: Screenshot case average 238.8
+PASS: Screenshot case tail contributes minimum 69.8
+PASS: Screenshot case maximum 272.6
+PASS: Screenshot case min <= mean <= max
+PASS: Rounds are weighted by their actual interval durations
+PASS: Merging rounds preserves byte count
+PASS: Real zero is included in minimum
+PASS: Real zero is included in average
+PASS: No measurement is unknown, not zero
+PASS: Short partial interval is mathematically represented
+PASS: Zero interval duration is rejected
+PASS: Negative byte count is rejected
+PASS: Non-finite measurement is rejected
+PASS: Confirmed upload retains the final partial interval
+PASS: Confirmed upload accounts for measured stall at end
+PASS: Confirmed upload uses the same weighted basis
+PASS: Confirmed upload stays within observed interval range
+PASS: Unconfirmed upload does not fabricate throughput
+PASS: First start directly invokes the engine
+PASS: Started worker terminates
+PASS: Worker can access shared math definitions after param binding
+PASS: First start publishes completion
+PASS: Second start works after completed first run
+PASS: Cancel does not launch another worker
+PASS: Room measurement blocks manual start without hidden UI dependencies
+PASS: Failed worker can be launched for recovery test
+PASS: Unexpected worker termination releases the running state
+PASS: Unexpected worker termination retains error details
+PASS: Invalid old ranges are hidden, never clamped to invented values
+PASS: Valid old upload range survives validation
+PASS: Compact view labels current traffic honestly
+PASS: Compact view does not show stale measurements as live data
+PASS: Compact view distinguishes last test from current traffic
+PASS: Compact view preserves actual live zero
+PASS: Compact view does not invent a speed during a pause
+PASS: Selected adapter computes bytes per elapsed time
+PASS: All-adapter option sums only matching counter deltas
+PASS: First passive counter reading is unknown
+PASS: Missing selected adapter is not fabricated as zero
+PASS: Invalid counter elapsed time is rejected
+PASS: A long suspended gap is not shown as a live rate
+PASS: Reset counters do not produce negative rates
+PASS: Idle adapter produces measured zero
+PASS: Live view works without a router API
+PASS: Live view exposes actual radio data when present
+PASS: Older result never replaces current PC traffic in live mode
+PASS: Result mode reads object results and average statistics
+PASS: Result ping is from that test, not the current connection
+PASS: Historical result does not mix in current radio signal
+PASS: New partial result is displayed and cancellation labelled
+PASS: Data-budget-limited result is explicitly labelled
+PASS: Active test takes priority over background traffic
+PASS: Selectable live statistics reflect the current phase
+PASS: Failed start is visible and does not display previous speeds
+PASS: Stale PC traffic is not presented as current
+PASS: Passive counter reader returns timestamp and adapter table
+PASS: Compact action starts shared test and switches to live
+PASS: Compact cancel delegates without launching another test
+PASS: Completing compact-started test automatically selects its result
+PASS: Completion clears the pending compact test marker
+PASS: Click selection changes the field and retains preference
+PASS: Mode selection returns to live readings without new test
+PASS: Adapter change resets baseline to avoid mixing counters
+PASS: Active test presents cancel action
+PASS: Sub-Mbit rates retain kbit units
+PASS: Sub-kbit rates are not rounded to false zero
+PASS: Unknown rate remains unknown
+PASS: Measured zero remains a measured zero
+PASS: Default preset is the short single-round test
+PASS: Old persisted default is explicitly migrated once
+PASS: Speed view uses a panel, not a separate form
+PASS: Connection-only doctor checks connectivity instead of returning a green selection hint
+PASS: Unsupported router actions are not offered in connection-only mode
+RESULT: 73 checks OK

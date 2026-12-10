@@ -1,0 +1,27 @@
+PINGdBm – zwei Wege, das Programm zu nutzen
+==========================================
+
+1 Installieren - fest auf diesem PC
+   PINGdBm-Setup.exe doppelklicken.
+   PINGdBm wird für deinen Windows-Benutzer eingerichtet (ohne Administrator-Rechte):
+   Startmenü-Eintrag, auf Wunsch Desktop-Verknüpfung, Eintrag unter
+   Einstellungen -> Apps (dort auch wieder deinstallieren).
+   Ordner: %LOCALAPPDATA%\Programs\PINGdBm
+
+2 Portabel - USB-Stick ohne Installation
+   PINGdBm.exe an einen beliebigen Ort kopieren (z. B. USB-Stick) und starten.
+   Es wird nichts installiert: alles – auch Messungen und Einstellungen – liegt
+   im Ordner "PINGdBm-App" direkt neben der PINGdBm.exe.
+
+Windows-Hinweis "Der Computer wurde durch Windows geschützt":
+   "Weitere Informationen" -> "Trotzdem ausführen" (die Datei ist nicht kostenpflichtig signiert).
+
+----------------------------------------------------------------------
+PINGdBm – two ways to use it
+
+1 Install - firmly on this PC: double-click PINGdBm-Setup.exe (no admin rights needed;
+  start menu entry, optional desktop shortcut, uninstall under Settings -> Apps).
+2 Portable - USB stick, no installation: copy PINGdBm.exe anywhere and start it;
+  everything stays in the "PINGdBm-App" folder next to it.
+
+MIT licence · (c) 2026 Jan Kiaulehn

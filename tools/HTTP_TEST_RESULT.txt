@@ -1,0 +1,16 @@
+PASS: loopback download 8.30141222678004 Mbit/s, 12 raw intervals
+PASS: confirmed loopback upload 25.1501474805397 Mbit/s
+PASS: upload payload budget respected
+PASS: permanent room entry and API-free connection profile present
+PASS: real low-rate HTTP transfer retained 51.2582227847992 kbit/s
+PASS: stalled transfer stopped within bound and did not invent capacity zero
+PASS: full 120 s configured test returned after budget in 3.07 s
+PASS: full worker result retains consistent interval statistics
+
+PASS: Real local IGD descriptor and SOAP response are parsed
+PASS: Router XML does not allow external entities
+PASS: Unexpected scheme is rejected
+PASS: Descriptor cannot redirect control calls to another host
+PASS: Invalid and negative router data is not reported as valid
+PASS: Missing capability is explicitly reported
+RESULT: 6 FRITZ checks OK (fixture only, no hardware test)

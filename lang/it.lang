@@ -1,0 +1,565 @@
+﻿# PINGdBm – Italiano
+# Formato: chiave = testo   ·   \n = nuova riga   ·   {0} {1} … vengono inseriti dal programma (non tradurre)
+@name = Italiano
+@rtl = 0
+@font =
+
+st.starting = Avvio della misurazione ...
+st.connecting = Connessione ...
+st.connected = Connesso al router {0} – nuovi valori ogni 2 secondi
+st.loggedin = (accesso effettuato)
+st.demo = MODALITÀ DEMO: i valori del router sono simulati (nessun router necessario). Ping, test di velocità e diagnosi sono reali.
+st.generic_ok = Router {0} raggiungibile – questo modello non fornisce valori di segnale. Si misurano ping, interruzioni e velocità.
+st.generic_fail = Il router {0} non risponde – controlla l'IP (di solito è sull'etichetta del router).
+st.internal = Errore interno nella parte di misura: {0}
+st.loading = Caricamento delle misure precedenti ...
+st.stick_gone = (Chiavetta USB non raggiungibile – {0} valori attendono in memoria e verranno salvati appena la chiavetta torna. Non chiudere il programma!)
+
+err.pw_missing = Il router richiede l'accesso: inserisci in alto la password del router e clicca «Connetti». (Il ping viene misurato comunque.)
+err.pw_wrong = Password del router errata. Controllala e clicca di nuovo «Connetti». (Dopo alcuni tentativi falliti il router si blocca per un po'.)
+err.locked = Troppi tentativi falliti – il router blocca l'accesso per qualche minuto. Poi clicca di nuovo «Connetti».
+err.already = Il router segnala «già connesso»: chiudi la pagina del router nel browser e clicca «Connetti».
+err.nodata = Il router non fornisce valori di segnale (errore {0}). Il ping continua a essere misurato.
+err.noxml = All'indirizzo {0} non risponde nessun router Huawei. Controlla l'IP del router in alto.
+err.unreach = Router {0} non raggiungibile – il portatile è sul Wi-Fi del router? L'IP è giusto?
+err.display = Errore di visualizzazione:
+err.folder = La cartella delle misure sulla chiavetta USB non è raggiungibile in questo momento.
+err.tool = Purtroppo non ha funzionato:\n{0}
+
+doc.no_net = Il portatile non è connesso a nessuna rete.
+doc.no_net.fix = Clicca sull'icona Wi-Fi in basso a destra e scegli il Wi-Fi del router (nome e password sono di solito sull'etichetta del router).
+doc.pc_wifi = Il portatile è connesso (Wi-Fi: {0})
+doc.pc_cable = Network connection detected (Wi-Fi/LAN not reliably distinguished here).
+doc.router_ok = Il router risponde a {0}
+doc.router_other = A {0} non risponde nessun router.
+doc.router_other.fix = Windows indica {0} come indirizzo del router. Il portatile è su un altro Wi-Fi? Collegati al Wi-Fi del router – oppure inserisci {0} come IP del router in alto e clicca «Connetti».
+doc.router_none = Il router non risponde.
+doc.router_none.fix = Le spie del router sono accese? Controlla l'alimentatore. Altrimenti stacca il router, aspetta 10 secondi, ricollegalo e aspetta 3 minuti.
+doc.generic = SIM, connessione mobile e segnale: non leggibili su questo modello di router (solo Huawei HiLink).
+doc.sim_ok = Scheda SIM rilevata e sbloccata
+doc.sim_none = Nessuna scheda SIM rilevata.
+doc.sim_none.fix = Stacca il router, estrai la SIM e reinseriscila nel verso giusto finché scatta. Poi ricollega il router.
+doc.sim_pin = La scheda SIM attende il PIN.
+doc.sim_pin.fix = Apri {0} nel browser e inserisci il PIN della SIM (nella lettera dell'operatore). Se possibile attiva «Salva PIN».
+doc.sim_puk = La scheda SIM è bloccata (serve il PUK).
+doc.sim_puk.fix = Apri {0} nel browser e inserisci il PUK della lettera dell'operatore – oppure chiama il servizio clienti.
+doc.sim_odd = Stato della SIM insolito (codice {0})
+doc.sim_odd.fix = Riavvia il router. Se resta così: prova la SIM in un telefono.
+doc.data_off = I dati mobili sono disattivati nel router.
+doc.data_off.fix = Clicca «Attiva dati mobili».
+doc.mob_ok = Il router è connesso alla rete mobile
+doc.mob_wait = Il router sta stabilendo la connessione ...
+doc.mob_wait.fix = Aspetta uno o due minuti e controlla di nuovo. Se ci vuole di più: riavvia il router.
+doc.mob_none = Il router non ha connessione internet tramite la rete mobile (stato {0}).
+doc.mob_none.fix = Riavvia il router. Se non basta: cerca un guasto di rete nell'app o sul sito dell'operatore.
+doc.need_pw = Dettagli del router non verificabili – password del router mancante o errata.
+doc.need_pw.fix = Inserisci la password del router in alto nella finestra principale, clicca «Connetti» e controlla di nuovo.
+doc.details_err = Dettagli del router non leggibili: {0}
+doc.weak = Il segnale ({0}) è molto debole (qualità {1} dB, potenza {2} dBm).
+doc.weak.fix = Avvicina il router a una finestra o usa «Trova il posto migliore».
+doc.signal_ok = Segnale ({0}) a posto (qualità {1} dB, potenza {2} dBm)
+doc.inet_loss = Internet raggiungibile, ma si perdono dati ({0} risposte su 4).
+doc.inet_loss.fix = Di solito segnale debole o disturbato: cerca un posto migliore per il router.
+doc.inet_slow = Internet raggiungibile, ma lento (ping medio {0} ms).
+doc.inet_slow.fix = La cella forse è sovraccarica o il segnale è debole. Se qualcuno sta scaricando o guardando video, è normale.
+doc.inet_ok = Internet raggiungibile (ping medio {0} ms)
+doc.inet_none_conn = Il router è connesso, ma internet non risponde.
+doc.inet_none_conn.fix = Riavvia il router. Se non basta: controlla un guasto dell'operatore (app o sito).
+doc.inet_none = Nessuna connessione internet.
+doc.inet_none.fix = Risolvi prima i punti rossi qui sopra.
+doc.dns = Gli indirizzi web non vengono risolti (errore DNS) – per questo le pagine non si caricano.
+doc.dns.fix = Riavvia il router. Sul portatile spesso aiuta anche spegnere e riaccendere il Wi-Fi.
+doc.web_ok = Le pagine web si caricano normalmente
+doc.web_fail = Internet funziona, ma una pagina di prova non si carica.
+doc.web_fail.fix = Forse solo per poco. Ricontrolla tra un minuto; se resta così: riavvia il router.
+doc.all_ok = Tutto a posto.
+doc.all_ok.fix = Se un singolo dispositivo non va ancora su internet: riavvialo o spegni e riaccendi il suo Wi-Fi.
+doc.aborted = Verifica interrotta: {0}
+
+act.reboot_ok = Il router si sta riavviando. Internet dovrebbe tornare tra circa 2–3 minuti – poi clicca «Verifica di nuovo».
+act.data_ok = I dati mobili sono attivi. Clicca «Verifica di nuovo» tra circa 30 secondi.
+act.failed = Purtroppo non ha funzionato: {0} Se serve, stacca brevemente il router e ricollegalo.
+
+router.generic = Altro router – solo ping, interruzioni e test di velocità
+country.other = Altro paese
+demo.title = DEMO – valori simulati
+
+lbl.router = Router:
+lbl.password = Password:
+lbl.remember = ricorda
+lbl.ontop = Finestra sempre in primo piano
+lbl.awake = Tieni sveglio il portatile
+lbl.simple = Solo voto
+btn.connect = Connetti
+btn.legend = Legenda
+btn.check = Diagnosi
+btn.tools = Strumenti
+btn.cancel = Annulla
+btn.close = Chiudi
+btn.save = Salva
+
+tip.model = I router Huawei HiLink forniscono i valori di segnale (5G/4G), ZTE e Netgear in via sperimentale (beta). Per tutti gli altri il programma misura ping, interruzioni e velocità.
+tip.password = La password della pagina del router {0} (non la password del Wi-Fi).
+tip.awake = Impedisce la sospensione finché il programma è aperto. Lo schermo può comunque spegnersi.
+tip.settings = Impostazioni: lingua, paese, router, tariffa, volume dati
+tip.info = Aiuto, requisiti, privacy e informazioni sul tuo paese
+tip.legend = Mostra il significato di linee, colori e segni nel grafico.
+tip.simple = Mostra solo il voto del segnale 0–100 invece di potenza (dBm) e qualità (dB).
+tip.check = Controlla portatile, router, SIM e internet e dice cosa fare.
+tip.tools = Profilo giornaliero, mappa di calore della pianta, orientare l'antenna, info cella, report PDF ...
+
+tile.all = QUESTO POSTO ORA
+tile.net = SEGNALE {0}  ·  VOTO
+tile.of100 = su 100
+tile.ping = PING  ·  ms
+tile.data = TRAFFICO ATTUALE  ·  Mbit/s
+tile.notreadable = non leggibile su questo router
+tile.nosignal = nessun segnale {0}
+tile.goodfrom = buono da 60
+tile.detail = Qualità {0} dB  ·  Potenza {1} dBm
+tile.outage = Interruzione!
+tile.noanswer = nessuna risposta da internet
+tile.pingdetail = tempo di risposta  ·  buono fino a 70 ms
+tile.upload = ↑ {0} Mbit/s upload
+tile.download = Download
+tile.nointernet = niente internet!
+tile.by5g = valutato sul 5G
+tile.only4g = solo 4G – qui niente 5G
+tile.byping = valutato sul ping (nessun valore di segnale)
+tile.nodata = nessun dato di segnale
+word.0 = PESSIMO
+word.1 = DEBOLE
+word.2 = COSÌ COSÌ
+word.3 = BUONO
+word.4 = TOP
+rate.none = nessun dato
+rate.4 = Ottimo
+rate.3 = Buono
+rate.2 = Medio
+rate.1 = Debole
+rate.0 = Molto debole
+
+help.all = Voto complessivo per il posto attuale.\nViene valutato il segnale 5G (se presente), altrimenti il 4G.\nTOP · BUONO · COSÌ COSÌ · DEBOLE · PESSIMO
+help.sig = Voto del segnale 0–100: potenza e qualità del segnale insieme – 5G a sinistra, 4G a destra per il confronto.\nBuono da 60, ottimo da 80 – sotto 40 diventa lento o cade.\n\ndB = qualità (SINR): quanto è pulito il segnale rispetto ai disturbi.\nPiù alto è meglio: sopra 13 dB buono, sopra 20 dB ottimo, sotto 0 dB molto disturbato.\n\ndBm = potenza (RSRP): quanto forte arriva il segnale al router.\nI numeri sono negativi, più vicino a 0 è meglio: sopra -80 ottimo, -90 buono, sotto -100 debole.
+help.ping = Tempo di risposta verso internet in millisecondi – meno è meglio.\nSotto 40 ottimo, fino a 70 buono, sopra 150 si notano ritardi (videochiamate, giochi).
+help.data = Quanti dati passano davvero dal router in questo momento.\nÈ il consumo attuale, non un test di velocità – 0 significa che nessuno usa internet ora.\nLa velocità reale la misura il «Test di velocità» a destra.
+help.btn = Cosa significano i valori?
+help.text = VOTO DEL SEGNALE 0–100 (5G e 4G affiancati)\nPotenza e qualità insieme. Buono da 60, ottimo da 80, sotto 40 diventa lento.\n\nQUALITÀ in dB (SINR) – il valore più importante\nQuanto è pulito il segnale rispetto ai disturbi. Sopra 13 dB buono, sopra 20 dB ottimo, sotto 0 dB molto disturbato.\n\nPOTENZA in dBm (RSRP)\nQuanto forte arriva il segnale. Numeri negativi, più vicino a 0 è meglio: sopra -80 ottimo, -90 buono, sotto -100 debole.\n\nPING in ms\nTempo di risposta verso internet. Sotto 40 ottimo, sopra 150 si notano ritardi.\n\nTEST DI VELOCITÀ\nDownload e upload sono valutati rispetto alla tariffa: 100 % = velocità piena della tariffa. Il «ping sotto carico» mostra se le videochiamate scattano quando qualcuno scarica.\n\nGRAFICO\nIn alto il ping, al centro il 5G, in basso il 4G. Linea blu = qualità (dB, scala sinistra), arancione tratteggiata = ricezione (dBm, scala destra). Sfondo rosso = problema (interruzione, 5G perso o molto lento). Passa il mouse sul grafico per i valori esatti.\n\nMISURARE UN POSTO\nPosiziona il router, clicca «Misura» – dopo 1 minuto la media viene salvata come scheda (fino a 10). Ogni misura si può eliminare con ✕.
+
+range.min = Ultimi {0} minuti
+range.h = Ultime {0} ore
+
+menu.profile = Profilo giornaliero – quando peggiora la rete?
+menu.plan = Mappa di calore della pianta
+menu.align = Orientare l'antenna
+menu.cell = Info cella (banda, cella, larghezza di banda)
+menu.pdf = Crea report PDF
+menu.tester = Report di test per GitHub
+menu.folder = Apri la cartella delle misure
+menu.settings = Impostazioni
+menu.info = Aiuto e informazioni
+
+leg.title = Come leggere il grafico
+leg.5g = 5G – segnale della rete 5G
+leg.4g = 4G – segnale della rete 4G (tratteggiato)
+leg.ping = Ping – tempo di risposta verso internet
+leg.green = area verde – fascia buona
+leg.yellow = area gialla – fascia media
+leg.red = area rossa – fascia debole
+leg.event = «Problema» – calo: interruzione, 5G perso o molto lento
+leg.loss = linea rossa – in quel momento niente internet
+leg.mark = tratteggio + etichetta – misura di un posto / avvio del programma
+leg.gap = Un vuoto in una linea = in quel punto non c'era alcun valore.
+leg.hover = Suggerimento: tieni il mouse sul grafico per vedere i valori esatti.
+leg.close = Clicca questa scheda per chiuderla.
+
+find.open = Trova il posto migliore
+find.tip = Prova passo passo diversi posti per il router e confrontali.
+find.title = Trova il posto migliore
+find.place = Stanza / posto:
+find.measure = Misura
+find.measure.tip = Misura per 1 minuto (con test di velocità in download e upload) e salva la media come risultato per questo posto.
+find.tone = Bip di ricerca (più veloce = meglio)
+find.tone.tip = Sempre lo stesso suono – più veloce suona, migliore è il segnale. Il volume si regola in Windows.
+find.tariff = Tariffa, download max.:
+find.close = Chiudi la ricerca
+find.collect = raccolta dei valori ...
+find.settle = il router si registra in rete ...
+find.sofar = finora {0} {1}/100
+find.speedrun = test di velocità in corso ...
+find.running = Misura di «{0}» – ancora {1} secondi.
+find.dontmove = Non spostare il router né l'antenna in questo tempo.
+find.full = Tutti i {0} posti sono occupati. Per misurare ancora, elimina una misura qui sotto con ✕.
+find.next = Posto successivo: sposta il router, inserisci un nome, «Misura».
+find.steps = 1. Metti il router nel posto (resta alimentato).\n2. Inserisci la stanza/il posto, ad es. «Soggiorno finestra».\n3. Clicca «Misura» – dopo 1 minuto compare il risultato.
+find.count = Misure salvate: {0} di {1}
+find.none = Nessuna misura salvata finora.
+find.toofew = La misura «{0}» ha troppo pochi valori – misura di nuovo, per favore.
+find.saved = Salvato: «{0}» – {1}
+find.cancelled = Misura annullata.
+find.busy = È già in corso un test di velocità o una misura – attendi un momento.
+find.default = Posto {0}
+find.summary = Posto migliore: {0}\n{1} · {2}\n\nTutti i posti:\n{3}\n\nMetti il router preferibilmente lì. Le misure restano salvate.
+find.summary.title = Risultato della ricerca
+
+place.speed = Download {0} Mbit/s ({1} % della tariffa, {2})
+place.up = Upload {0} Mbit/s
+place.nospeed = Test di velocità non possibile
+place.sum5 = 5G {0}/100 ({1})
+place.sum4 = solo 4G {0}/100 ({1})
+place.nosignal = senza valori di segnale
+
+card.down = DOWNLOAD
+card.ping = PING
+card.pct = {0} % della tariffa
+card.outages = {0} interruzioni
+card.when = Misurato il {0}, {1} valori (1 minuto).
+card.delete = Elimina misura
+card.delete.q = Eliminare la misura «{0}»?
+
+speed.open = Test di velocità
+speed.tip = Test di velocità dettagliato: download, upload, ping, ping sotto carico, jitter, perdita di pacchetti e DNS.
+speed.title = Test di velocità
+speed.today = oggi {0} MB
+speed.down = DOWNLOAD
+speed.up = UPLOAD
+speed.ping = PING
+speed.pingl = PING SOTTO CARICO
+speed.jitter = JITTER
+speed.loss = PERDITA PACCHETTI
+speed.dns = DNS
+speed.mb = DATI USATI
+speed.down.tip = Quanto velocemente arrivano i dati da internet. Tra parentesi: quota della tua tariffa.
+speed.up.tip = Quanto velocemente partono i dati verso internet (videochiamate, caricare foto, cloud). Tra parentesi: quota della tua tariffa.
+speed.ping.tip = Tempo di risposta con la linea libera. Sotto 40 ms è ottimo.
+speed.pingl.tip = Tempo di risposta con la linea a pieno carico. Se sale molto, videochiamate e giochi scattano appena qualcuno scarica.
+speed.jit.tip = Quanto varia il ping. Sotto 10 ms buono, sopra 30 ms disturba telefonate e videochiamate.
+speed.loss.tip = Quanti pacchetti di dati vanno persi. 0 % è normale, dal 2 % ci sono interruzioni.
+speed.dns.tip = Quanto velocemente vengono tradotti gli indirizzi web. Sotto 50 ms è buono.
+speed.mb.tip = Volume di dati usato da questo test. Il limite per test si imposta nelle impostazioni.
+speed.grade = Reattività sotto carico: {0} – {1}
+speed.grade.tip = Voto come nei test professionali («bufferbloat»): di quanto sale il ping quando la linea è piena. A+ e A sono ideali.
+grade.Ap = eccellente
+grade.A = ottimo
+grade.B = buono
+grade.C = ritardo percepibile
+grade.D = forte ritardo
+grade.F = ritardo molto forte
+speed.start = Avvia test di velocità
+speed.last = Ultimo test: {0}
+speed.failed = Test di velocità non riuscito – niente internet o server non raggiungibile.
+speed.cancelled = Test di velocità annullato.
+speed.auto = Automatico ogni {0} min – prossimo test alle {1}
+speed.phase.server = Ricerca del server più veloce ...
+speed.phase.ping = Misura di ping, jitter e perdita di pacchetti ...
+speed.phase.down = Misura del download ...
+speed.phase.up = Misura dell'upload ...
+speed.phase.done = Fatto.
+
+ev.tip = Espandi: elenco dei cali con ora, durata e – se trovata – causa. Nel grafico hanno lo sfondo rosso.
+ev.count = Problemi nelle ultime 24 h: {0}
+ev.none = Finora nessun problema rilevato.
+ev.short = al controllo era già tutto a posto (breve interruzione)
+ev.down_router = Niente internet (router non raggiungibile)
+ev.down_inet = Interruzione di internet (nessuna risposta da internet)
+ev.lost5g = 5G perso – solo 4G
+ev.slow = Connessione molto lenta (ping oltre 300 ms)
+ev.noise5g = Segnale 5G molto disturbato
+
+plot.score = Voto del segnale
+plot.score.hint = 0–100  ·  più alto = meglio  ·  buono da 60
+plot.ping = Ping
+plot.ping.hint = ms  ·  più basso = meglio
+chart.event = Problema
+chart.loss = Interruzione
+chart.wait = In attesa dei primi valori ...
+chart.nodata = Ancora nessun valore per questo periodo – il programma deve restare aperto più a lungo.
+chart.start = Avvio del programma
+hover.avg = (media di questo minuto)
+hover.sig = voto {0}/100  –  qualità {1} dB, potenza {2} dBm
+hover.nosig = nessun segnale
+hover.loss = INTERRUZIONE
+hover.place = Posto: {0}
+hover.event = Problema: {0}
+
+chk.title = Diagnosi – cosa succede con internet?
+chk.running = Controllo di portatile, router, SIM e internet ...\n(circa 10–20 secondi)
+chk.result = Risultato del {0}
+chk.howto = Soluzione:
+chk.saved = (Il risultato è salvato anche in «problem-reports.txt» nella cartella delle misure.)
+chk.again = Verifica di nuovo
+chk.dataon = Attiva dati mobili
+chk.dataon.run = Attivazione dei dati mobili ...
+chk.reboot = Riavvia router
+chk.reboot.q = Riavviare il router adesso? Internet sarà assente per circa 2–3 minuti.
+chk.reboot.run = Invio del comando di riavvio al router ...
+
+set.title = Impostazioni
+wiz.title = Benvenuto in PINGdBm
+wiz.text = Solo una breve configurazione – tutto si può cambiare dopo con l'ingranaggio in alto a destra. Tutto viene salvato solo qui, nella cartella del programma (sulla chiavetta).
+wiz.go = Iniziamo
+set.lang = Lingua
+set.country = Paese
+set.country.tip = Così il programma mostra l'autorità e lo strumento di misura ufficiale del tuo paese.
+set.router = Router
+set.ip = Indirizzo del router (IP)
+set.ip.tip = Di solito è sull'etichetta sotto il router. Per Huawei quasi sempre 192.168.8.1.
+set.tdown = Tariffa: download max.
+set.tup = Tariffa: upload max.
+set.tariff.tip = Il massimo consentito dalla tua tariffa. La velocità misurata viene confrontata con questo valore – 100 % = velocità piena della tariffa.
+set.tariff.hint = Si trova nella sintesi contrattuale o nella scheda informativa («velocità massima stimata»).
+set.maxmb = Limite dati per test
+set.maxmb.tip = Un test di velocità si ferma al più tardi a questa quantità di dati. Con tariffe a volume limitato tienilo basso (ad es. 50 MB).
+set.auto = Misura automaticamente
+set.auto.off = disattivato
+set.auto.every = ogni {0} minuti
+set.auto.tip = Breve test di velocità a intervalli fissi. Così il profilo giornaliero mostra a che ora la rete rallenta.
+set.auto.none = Nessun consumo di dati per test automatici.
+set.auto.est = Consuma fino a circa {0} MB al giorno – con dati limitati meglio disattivarlo.
+set.notify = Notifica di Windows quando internet cade e torna
+set.splash = Mostra l'animazione iniziale
+set.restart.q = La nuova lingua vale dopo il riavvio del programma. Riavviare adesso?
+
+
+prof.title = Profilo giornaliero
+prof.sig = Voto del segnale per ora del giorno (0–100)
+prof.ping = Ping per ora del giorno
+prof.loss = Tempo di interruzione per ora del giorno
+prof.down = Download per ora del giorno (test di velocità)
+prof.nodata = Ancora nessun dato. Il profilo si riempie mentre il programma è aperto – meglio per qualche giorno.
+prof.base = Base: {0} giorni, {1} valori al minuto. Barra contornata = ora più debole.
+prof.worst = Segnale più debole: {0}–{1} (voto {2})  ·  migliore: dalle {3} (voto {4})
+prof.worstping = Risposta più lenta: {0}–{1} (ping medio {2} ms)
+prof.tipauto = Suggerimento: attiva «Misura automaticamente» nelle impostazioni, così il profilo mostra anche la velocità per ora.
+
+plan.title = Mappa di calore della pianta
+plan.step1 = 1. Pianta
+plan.load = Carica immagine (foto, schizzo, pianta) ...
+plan.grid = Senza immagine – griglia vuota
+plan.grid.q = Rimuovere l'immagine caricata e usare una griglia vuota?
+plan.step2 = 2. Scegli un posto, poi clicca sulla pianta
+plan.remove = Rimuovi il punto dalla pianta
+plan.step3 = 3. Visualizza
+plan.m.score = Voto complessivo
+plan.m.down = Download
+plan.m.sig5 = Segnale 5G
+plan.m.sig4 = Segnale 4G
+plan.m.ping = Ping
+plan.heat = Mostra area colorata (mappa di calore)
+plan.export = Salva come immagine
+plan.hint = Suggerimento: fotografa la pianta o disegnala su carta e carica la foto. I colori tra i punti sono stimati – più posti misuri, più è preciso.
+plan.empty = Prima misura dei posti («Trova il posto migliore»), poi segnali qui.
+plan.noplaces = (ancora nessuna misura di posti)
+plan.select = Scegli prima un posto a sinistra.
+plan.filter = Immagini
+plan.loaderr = Impossibile caricare l'immagine:\n{0}
+
+align.title = Orientare l'antenna
+align.net = SEGNALE {0}
+align.sinr = Qualità (SINR) in dB – il valore più importante, più alto è meglio
+align.rsrp = Potenza (RSRP) in dBm – più vicino a 0 è meglio
+align.best = Valore migliore: {0} dB / {1} dBm (alle {2})
+align.how = Come fare: ruota o sposta lentamente router o antenna a piccoli passi e aspetta 5–10 secondi dopo ogni passo. Ora i valori arrivano ogni secondo. La freccia indica se migliora (↑) o peggiora (↓). Alla fine scegli la posizione con il valore migliore.
+align.reset = Azzera valore migliore
+align.tone = Bip di ricerca
+
+cell.title = Info cella
+cell.intro = Dettagli tecnici della connessione mobile come li riporta il router. Utile per utenti esperti e per segnalare errori.
+cell.col.name = Valore
+cell.col.value = Contenuto
+cell.col.desc = Significato
+cell.operator = Operatore
+cell.network = Rete
+cell.none = Nessun dato di cella – disponibile solo sui router Huawei HiLink (di solito dopo l'accesso).
+cell.d.band = Banda di frequenza
+cell.d.pci = Identificativo della cella (antenna) vicina
+cell.d.id = Numero univoco della cella
+cell.d.arfcn = Numero di canale (frequenza esatta)
+cell.d.bw = Larghezza del canale – più MHz = più velocità possibile
+cell.d.rsrp = Potenza del segnale, più vicino a 0 = meglio
+cell.d.rsrq = Qualità del segnale, sopra -10 dB buona
+cell.d.sinr = Segnale rispetto ai disturbi, più alto = meglio
+cell.d.rssi = Potenza totale ricevuta, disturbi compresi
+cell.d.tx = Potenza di trasmissione del router – alta = lontano dall'antenna
+cell.d.cqi = Qualità del canale riportata dal router (0–15)
+cell.d.mcs = Livello di modulazione (più alto = più veloce)
+cell.d.tac = Codice d'area della rete
+band.low = banda bassa: grande portata, passa bene i muri, piuttosto lenta
+band.mid = banda media: equilibrio tra portata e velocità
+band.high = banda alta: molto veloce, ma portata breve e debole dietro i muri
+band.mmw = onde millimetriche: velocissime, richiedono quasi vista libera verso l'antenna
+
+info.title = Aiuto e informazioni
+info.tab.help = Aiuto e FAQ
+info.tab.req = Requisiti
+info.tab.privacy = Privacy
+info.tab.country = Il tuo paese
+info.tab.about = Informazioni
+info.req = REQUISITI\n\nComputer\n• Windows 10 (versione 1809 o successiva) o Windows 11 – anche Windows su ARM\n• Windows PowerShell 5.1 – incluso in Windows, niente da installare\n• .NET Framework 4.7.2 o successivo – incluso in Windows 10/11\n• Schermo da 1280 × 720 pixel in su\n• Wi-Fi o cavo di rete verso il router\n\nChiavetta USB o SSD\n• almeno 50 MB liberi (misure: circa 5–10 MB al giorno)\n• file system exFAT, NTFS o FAT32 – l'unità deve avere una lettera\n• Il programma funziona direttamente dalla chiavetta: non si installa né si copia nulla sul computer.\n\nRouter\n• Tutte le funzioni (segnale 5G/4G, info cella, controllo SIM, riavvio): router Huawei con interfaccia HiLink, ad es. 5G CPE 5s (H153-381), 5G CPE Pro, B311, B535, B618, B818, E5xxx, E3372h\n• Tutti gli altri router: ping, interruzioni, test di velocità, profilo giornaliero, pianta, report PDF\n\nNon supportati\n• macOS, Linux, Android, iPhone\n• PC aziendali in cui gli script PowerShell sono bloccati (ad es. AppLocker)\n\nA cosa si collega il programma\n• Router (locale) · 1.1.1.1 e 8.8.8.8 (ping) · server di test: Cloudflare, Tele2, OVH, Hetzner, Leaseweb · www.msftconnecttest.com (diagnosi). A nient'altro.
+info.privacy = PRIVACY\n\nLogs, spots, floor plan and settings are stored in the program folder. Windows may independently create temporary files and system logs.\n\nNo account, advertising or transmission of measurement logs to developers. The router password is saved only on request using Windows DPAPI, bound to the Windows user and computer.\n\nPing, diagnostics and speed tests contact external test servers. These receive the public IP address and connection metadata, and synthetic test payloads during speed tests. Server operators may process connection data under their own policies.\n\nCell identifiers can approximately reveal location. GitHub test reports are created on request and should be reviewed before publication.\n\nDelete measurements to remove saved measurements; settings are stored in settings.ini.
+info.license = Licenza: MIT – uso, condivisione e modifica gratuiti. Senza garanzia.\nValori di segnale solo con router Huawei HiLink. Huawei è un marchio di Huawei Technologies Co., Ltd.; questo progetto non è collegato a Huawei.
+
+country.reg = Autorità competente: {0}
+country.tool = Strumento di misura ufficiale: {0}
+country.cert = Le misure con questo strumento sono certificate dall'autorità e possono valere come prova verso l'operatore.
+country.notool = Non conosciamo uno strumento di misura ufficiale dell'autorità.
+country.eu = UE: per l'internet mobile il contratto deve indicare la velocità massima stimata in download e upload (Regolamento (UE) 2015/2120). Se le prestazioni si discostano in modo significativo e continuativo, puoi avere diritti secondo la legge nazionale – la prova la fornisce uno strumento di misura certificato dall'autorità.
+country.note.de = Germania: dal 20 aprile 2026 la Bundesnetzagentur offre l'app gratuita «Breitbandmessung Nachweisverfahren Mobilfunk». Per una prova servono 30 misure in cinque giorni di calendario (sei al giorno). L'app funziona sullo smartphone; le condizioni esatte sono su breitbandmessung.de.
+country.general = Importante: le misure di questo programma non sono una prova con valore legale. Ti aiutano a trovare il posto migliore, a riconoscere i problemi e a descriverli bene all'operatore (ad es. con il report PDF).
+
+note.down.title = Interruzione di internet
+note.down = Dalle {0}: {1}
+note.back.title = Internet è tornato
+note.back = L'interruzione è durata {0}.
+
+rep.title = Report di misura
+rep.created = Creato il {0}
+rep.country = Paese
+rep.router = Router
+rep.tariff = Tariffa (download / upload)
+rep.avail = Disponibilità (24 h)
+rep.events = Problemi (24 h)
+rep.sig = Voto medio segnale 5G / 4G
+rep.ping = Ping medio
+rep.period = Periodo: {0}  ·  {1} valori al minuto
+rep.chart = Andamento delle ultime 24 ore
+rep.speed = Test di velocità
+rep.nospeed = Nessun test di velocità.
+rep.col.time = Ora
+rep.col.type = Tipo
+rep.col.load = Ping sotto carico
+rep.col.grade = Voto
+rep.col.place = Posto
+rep.col.score = Totale
+rep.col.dur = Durata
+rep.col.kind = Problema
+rep.col.cause = Causa
+rep.type.manual = manuale
+rep.type.place = misura di un posto
+rep.type.auto = automatico
+rep.places = Posti misurati
+rep.evlist = Ultimi problemi
+rep.official = Misura ufficiale e i tuoi diritti
+rep.disclaimer = Creato con PINGdBm – non è una prova con valore legale
+rep.page = Pagina {0} di {1}
+
+tester.title = Report di test per GitHub
+tester.intro = Questo report aiuta a migliorare il programma per altri router e paesi. Non contiene dati personali (niente IMEI, niente numero di telefono, niente ID cella, niente nome del Wi-Fi). Leggilo prima di inviarlo.
+tester.copy = Copia negli appunti
+tester.copied = Copiato ✓
+tester.save = Salva sulla chiavetta
+tester.github = Segnala su GitHub ...
+tester.norepo = L'indirizzo GitHub del progetto non è ancora impostato (data\project.ini).
+
+unit.s = {0} s
+unit.min = {0} min
+unit.h = {0} h
+
+# v2.1
+router.operator = Huawei con logo dell'operatore (Vodafone, TIM, WindTre …)
+router.beta = – beta
+router.basic = – solo ping e velocità
+st.nosig = Il router {0} risponde ma non fornisce valori di segnale – inserisci la password del router e premi «Connetti».
+plot.net = Segnale {0}
+plot.net.hint = qualità dB a sinistra · ricezione dBm a destra · più alto = meglio
+plot.qual = Qualità dB
+plot.recv = Ricezione dBm
+chart.norouter = Nessun valore di segnale – router non connesso (vedi nota in alto)
+chart.nonet = Al momento nessun segnale {0} qui
+leg.qual = Qualità (SINR, dB) – scala sinistra, più alto = meglio
+leg.recv = Ricezione (RSRP, dBm) – scala destra, tratteggiata
+speed.minmax = min {0} – max {1}
+speed.ofplan = {0} % dell'offerta ({1})
+speed.lossof = {0} su {1} ping
+speed.pingl.detail = +{0} ms sotto carico
+speed.overplan = Più della tua offerta – controlla l'offerta nelle impostazioni (o stai misurando un'altra linea).
+speed.dur = Durata del test
+speed.dur.tip = Quanto dura la misura. Ping e perdita di pacchetti vengono misurati per tutto il tempo, download e upload più volte e mediati. Più lungo = più affidabile, ma usa più dati (limite: impostazioni).
+speed.dur.rec = (consigliato)
+speed.dur.rounds = {0}× down/up
+speed.round = Giro {0}
+speed.remaining = ancora {0}
+speed.phase.wait = Pausa – ping e perdita di pacchetti vengono ancora misurati ...
+speed.never2 = Nessun test ancora. Durata {0}, al massimo {1} MB.
+set.dur = Durata dello speed test
+
+meter.details = More details
+meter.stats = Min / Average / Max
+meter.ready = Test result / ready
+meter.note = Download: cyan · Upload: violet · real transfer intervals; pauses are not zero speed
+meter.method = Average: time-weighted active rounds. Min/max: raw ~1 s intervals. Upload live/curve provisional sent bytes; final upload statistics use confirmed requests. TCP fallback is not ICMP packet loss.
+router.connection = Connection only (Wi-Fi / LAN)
+router.connection.note = Uses the current Windows connection; no router login or router API requests. This selection does not force a network adapter.
+router.cat.dsl = DSL / VDSL
+router.cat.cable = Cable / DOCSIS
+router.cat.fiber = Fiber / ONT
+router.cat.mesh = Wi-Fi / Mesh
+router.cat.mobile = Mobile LTE / 5G
+
+meter.limit = Data limit reached · transfers may be shorter than the selected total duration
+meter.history = Additional metrics: last completed test
+
+speed.startfailed = The test could not start. Please retry; technical details are available in the error state.
+speed.finalizing = The previous test is still finishing. Please wait briefly.
+speed.workerfailed = The measurement worker stopped unexpectedly. You can try again.
+
+compact.menu = Compact mode
+compact.title = Compact
+compact.front = Always on top
+compact.openmain = Open
+compact.wait = Waiting for measurements
+compact.traffic = Current router traffic
+compact.last = Last speed test
+compact.stale = No fresh measurements
+
+speed.statslegacy = Older measurement: inconsistent min/max values have been hidden.
+
+# Compact live traffic and selectable metrics (Beta 3)
+compact.mode.live = Live
+compact.mode.result = Result
+compact.partial = Test partly failed
+compact.limited = Data limit reached · partial result
+compact.pc = PC traffic · live
+compact.pc.tip = Actual traffic on selected PC adapters, including local transfers. Not maximum Internet capacity. Prefer selecting one adapter when several or virtual adapters are present.
+compact.testing = Running speed test. Empty fields have not yet been measured; live upload is provisional. Ping and radio signal come from connection monitoring.
+compact.slot = Value slot {0}
+compact.adapter = PC network adapter
+compact.adapters.all = All active LAN/Wi-Fi adapters (sum)
+compact.duration = Speed test duration
+compact.test.tip = Duration: {0} s · payload budget: max. {1} MB. Protocol overhead is additional. Choose duration in the Live/Result menu; data limit in Settings.
+compact.field.Down = Download
+compact.field.Up = Upload
+compact.field.Ping = Ping
+compact.field.DownMin = Download Min
+compact.field.DownAvg = Download Ø
+compact.field.DownMax = Download Max
+compact.field.UpMin = Upload Min
+compact.field.UpAvg = Upload Ø
+compact.field.UpMax = Upload Max
+compact.field.Jitter = Jitter
+compact.field.Loss = Packet loss
+compact.field.PingDown = Ping on download
+compact.field.PingUp = Ping on upload
+compact.field.MB = Test data
+compact.field.Rsrp5 = 5G RSRP
+compact.field.Sinr5 = 5G SINR
+compact.field.Rsrp4 = 4G RSRP
+compact.field.Sinr4 = 4G SINR
+
+compact.start = Speedtest · {0} s · ≤{1} MB
+
+# Embedded speed and read-only router adapter, Beta 4
+speed.standard = Standard · 6 s download / 8 s upload
+speed.back = Overview
+speed.budget = MB payload budget
+speed.activity = Testing · {0} / {1} MB payload
+speed.wait.explain = Scheduled long-test pause · ping continues
+speed.awaiting = Awaiting network response · you can cancel
+speed.testing.note = Live transferred-byte rates · upload provisional · more values after completion
+speed.ready.note = Short standard test · results remain until the next test
+speed.partial = Partial result – some measurements failed
+speed.dns.method = DNS: bounded system lookup of the test host, possibly using the OS cache. Not an uncached DNS benchmark.
+speed.interval.note = Min/Avg/Max: same 250 ms intervals after warmup. Not equivalent to extrema of 1 s intervals. KB/s = Mbit/s × 125.
+speed.phase.dns = Checking name resolution
+intro.continue = Open program
+router.fritz.unavailable = FRITZ! WAN data unavailable. Check local UPnP status sharing/firmware; PC tests remain available.
