@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Impressum – PINGdBm</title>
+<style>
+  :root{--bg:#0b0a0a;--card:#1b1817;--line:#2e2926;--ink:#f6efe9;--muted:#b9aa9e;--acc:#f97316;--acc2:#fb923c;--accd:#c2410c}
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Segoe UI",system-ui,-apple-system,sans-serif}
+  a{color:var(--acc2)}
+  a:focus-visible,.btn:focus-visible{outline:3px solid var(--acc2);outline-offset:3px;border-radius:10px}
+  .skip{position:absolute;left:-999px;top:8px;background:var(--acc);color:#180e06;padding:8px 14px;border-radius:8px;font-weight:600}
+  .skip:focus{left:8px}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+  header{display:flex;align-items:center;justify-content:space-between;padding:20px 0}
+  .logo{font-weight:700;font-size:24px;letter-spacing:.5px;color:var(--ink);text-decoration:none}
+  .logo span{background:linear-gradient(90deg,#fdba74,#c2410c);-webkit-background-clip:text;background-clip:text;color:transparent}
+  nav a{color:var(--muted);text-decoration:none;margin-left:22px;font-size:15px}
+  nav a:hover{color:var(--ink)}
+  .hero{padding:24px 0 8px}
+  .hero img{width:100%;height:auto;border-radius:18px;border:1px solid var(--line);display:block}
+  h1{font-size:clamp(30px,4.4vw,48px);line-height:1.15;margin:36px 0 12px}
+  h1 em{font-style:normal;color:var(--acc2)}
+  .lead{font-size:19px;color:var(--muted);max-width:720px;margin:0 0 28px}
+  .cta{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+  .btn{display:inline-block;background:var(--acc);color:#180e06;font-weight:700;font-size:18px;text-decoration:none;padding:15px 28px;border-radius:12px}
+  .btn:hover{background:var(--acc2)}
+  .btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line);font-weight:600}
+  .btn.ghost:hover{border-color:var(--acc)}
+  .small{font-size:14px;color:var(--muted)}
+  section{padding:56px 0 8px}
+  h2{font-size:28px;margin:0 0 20px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 22px}
+  .card h3{margin:0 0 6px;font-size:18px}
+  .card p{margin:0;color:var(--muted);font-size:15.5px}
+  .points{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+  .points li{padding-left:24px;position:relative}
+  .points li::before{content:"";position:absolute;left:4px;top:.62em;width:8px;height:8px;border-radius:50%;background:var(--acc)}
+  .steps{counter-reset:s;list-style:none;padding:0;margin:0;display:grid;gap:12px}
+  .steps li{counter-increment:s;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px 14px 60px;position:relative}
+  .steps li::before{content:counter(s);position:absolute;left:16px;top:12px;width:30px;height:30px;border-radius:50%;background:var(--acc);color:#180e06;font-weight:700;display:grid;place-items:center}
+  .note{border-left:4px solid var(--acc);background:var(--card);border-radius:12px;padding:14px 18px;color:var(--muted);font-size:15.5px}
+  footer{border-top:1px solid var(--line);margin-top:64px;padding:26px 0 40px;color:var(--muted);font-size:14px}
+  footer a{color:var(--muted);margin-right:18px}
+  @media (max-width:640px){nav{display:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#inhalt">Zum Inhalt springen</a>
+<div class="wrap">
+  <header>
+    <a class="logo" href="index.html" aria-label="PINGdBm Startseite">PING<span>dBm</span></a>
+    <nav aria-label="Seitenbereiche"><a href="index.html">Startseite</a><a href="index.html#download">Download</a></nav>
+  </header>
+  <main id="inhalt" style="max-width:760px">
+    <h1>Impressum</h1>
+    <h2 style="font-size:20px;margin-top:28px">Angaben gemäß § 5 DDG</h2>
+    <p>Jan Kiaulehn<br>
+    Wehrmathen 27<br>
+    12529 Schönefeld<br>
+    Deutschland</p>
+    <h2 style="font-size:20px;margin-top:28px">Kontakt</h2>
+    <p>E-Mail: <a href="mailto:kontakt@pingdbm.de">kontakt@pingdbm.de</a></p>
+    <h2 style="font-size:20px;margin-top:28px">Verantwortlich für den Inhalt</h2>
+    <p>Jan Kiaulehn (Anschrift wie oben)</p>
+    <h2 style="font-size:20px;margin-top:28px">Hinweis</h2>
+    <p>PINGdBm ist ein privates, nicht-kommerzielles Projekt und wird kostenlos zur Verfügung gestellt. Für Inhalte externer Links (z. B. GitHub) sind deren Betreiber verantwortlich.</p>
+  </main>
+  <footer>
+    <p><a href="index.html">Startseite</a><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></p>
+    <p>© 2026 Jan Kiaulehn</p>
+  </footer>
+</div>
+</body>
+</html>
